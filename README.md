@@ -1,4 +1,4 @@
-# Hi, I'm Aziz Aoudi 👋
+# Hi, I'm Aziz Oudi 👋
 
 Master's student in **Artificial Intelligence**, based in Tunisia, with a background in **Applied Mathematics and Data Science** (Faculty of Sciences of Tunis, University of Tunis El Manar).
 
